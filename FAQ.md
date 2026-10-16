@@ -45,7 +45,7 @@ Set `"profile"` in `$config` (or pass a profile on the CLI) to pick the AWS CLI 
 
 ### Can I get autocomplete for `envilder.json`?
 
-Yes. Add `"$schema": "https://envilder.com/schema/map-file.v1.json"` to the file.
+Yes. It is optional: add `"$schema": "https://envilder.com/schema/map-file.v1.json"` to the file to get IDE autocomplete and validation.
 
 ### What do I need installed?
 

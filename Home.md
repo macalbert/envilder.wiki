@@ -24,7 +24,6 @@ and resolve them consistently from AWS SSM Parameter Store or Azure Key Vault.
 
 ```json
 {
-  "$schema": "https://envilder.com/schema/map-file.v1.json",
   "API_KEY": "/myapp/prod/api-key",
   "DB_PASSWORD": "/myapp/prod/db-password"
 }
