@@ -8,6 +8,7 @@
 - [pull](https://envilder.com/docs/cli/pull/)
 - [exec](https://envilder.com/docs/cli/exec/)
 - [push](https://envilder.com/docs/cli/push/)
+- [validate](https://envilder.com/docs/cli/validate/)
 
 **Integrations**
 - [GitHub Action](https://envilder.com/docs/github-action/)

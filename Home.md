@@ -15,6 +15,7 @@ and resolve them consistently from AWS SSM Parameter Store or Azure Key Vault.
 | Generate a `.env` file | [`envilder pull`](https://envilder.com/docs/cli/pull/) |
 | Run my app without a `.env` file | [`envilder exec`](https://envilder.com/docs/cli/exec/) |
 | Upload local values to my cloud | [`envilder push`](https://envilder.com/docs/cli/push/) |
+| Check every secret exists before a deploy | [`envilder validate`](https://envilder.com/docs/cli/validate/) |
 | Load secrets in CI/CD | [GitHub Action](https://envilder.com/docs/github-action/) |
 | Load secrets at app startup | [.NET](https://envilder.com/docs/sdks/dotnet/) · [Python](https://envilder.com/docs/sdks/python/) · [Node.js](https://envilder.com/docs/sdks/nodejs/) |
 | Set up my cloud provider | [AWS SSM](https://envilder.com/docs/providers/aws-ssm/) · [Azure Key Vault](https://envilder.com/docs/providers/azure-key-vault/) |
@@ -32,6 +33,7 @@ and resolve them consistently from AWS SSM Parameter Store or Azure Key Vault.
 ```bash
 npx envilder                     # writes .env from envilder.json
 npx envilder exec -- npm run dev # or run a command with the secrets in memory
+npx envilder validate            # check the map file and that every secret exists
 ```
 
 ## More

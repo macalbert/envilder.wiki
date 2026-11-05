@@ -1,7 +1,7 @@
 # 🗺️ Roadmap
 
-Envilder already covers the CLI (`pull`, `push`, `exec`), the GitHub Action, and runtime SDKs
-for .NET, Python, and Node.js, on AWS SSM and Azure Key Vault.
+Envilder already covers the CLI (`pull`, `push`, `exec`, `validate`), the GitHub Action, and runtime SDKs
+for .NET, Python, and Node.js (including startup contract validation), on AWS SSM and Azure Key Vault.
 
 Next priorities include **Go and Java SDKs** and **GCP Secret Manager**.
 
