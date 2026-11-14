@@ -19,6 +19,7 @@
 **Providers**
 - [AWS SSM](https://envilder.com/docs/providers/aws-ssm/)
 - [Azure Key Vault](https://envilder.com/docs/providers/azure-key-vault/)
+- [Custom provider (SDKs)](https://envilder.com/docs/providers/custom/)
 
 **Wiki**
 - [[FAQ]]

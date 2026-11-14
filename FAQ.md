@@ -10,6 +10,14 @@ cloud provider stays the source of truth; Envilder is the mapping and resolution
 
 AWS SSM Parameter Store (the default) and Azure Key Vault. GCP Secret Manager is on the [[Roadmap]].
 
+### Can I use my own secret store, or a fake in tests?
+
+In the runtime SDKs (1.2+), yes: pass any provider to the fluent builder with `withSecretProvider()`
+(`with_secret_provider()` in Python, `WithSecretProvider()` in .NET). The map file and contract
+validation work as usual. See the [custom provider guide](https://envilder.com/docs/providers/custom/) and the
+[runnable examples](https://github.com/macalbert/envilder-examples#bring-your-own-secret-store-a-custom-provider).
+The CLI and the GitHub Action support AWS SSM and Azure Key Vault only.
+
 ### How do I choose the provider?
 
 Add a `$config` section to `envilder.json`:
